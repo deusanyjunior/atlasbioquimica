@@ -1,0 +1,60 @@
+export const edgeDetails = {
+  'ciclo-de-krebs': [
+    { input: 'Acetil-CoA + H₂O', output: 'CoA-SH', control: '↑ ADP · ↓ ATP, NADH, citrato, succinil-CoA' },
+    { input: '−H₂O / +H₂O', output: 'cis-Aconitato', control: '↓ Fluoroacetato' },
+    { input: 'NAD⁺', output: 'NADH + H⁺ + CO₂', control: '↑ ADP, Ca²⁺ · ↓ ATP, NADH' },
+    { input: 'NAD⁺ + CoA-SH', output: 'NADH + H⁺ + CO₂', control: '↑ Ca²⁺ · ↓ NADH, ATP, succinil-CoA' },
+    { input: 'GDP + Pi', output: 'GTP + CoA-SH', control: 'Fosforilação no nível do substrato' },
+    { input: 'FAD', output: 'FADH₂', control: '↓ Malonato, oxaloacetato' },
+    { input: 'H₂O', output: 'L-Malato', control: 'Reação reversível' },
+    { input: 'NAD⁺', output: 'NADH + H⁺', control: 'Puxada pelo consumo de oxaloacetato' },
+  ],
+  gliconeogenese: [
+    { input: '2 ATP + 2 HCO₃⁻', output: '2 ADP + 2 Pi', control: 'Biotina · ↑ Acetil-CoA · ↓ ADP' },
+    { input: '2 GTP', output: '2 GDP + 2 CO₂', control: 'PEPCK: ↑ glucagon/cortisol · ↓ insulina' },
+    { input: '2 H₂O', output: '2 × 3-fosfoglicerato', control: 'Enolase + fosfoglicerato mutase' },
+    { input: '2 ATP + 2 NADH + 2 H⁺', output: '2 ADP + 2 NAD⁺ + 2 Pi', control: 'PGK + GAPDH' },
+    { input: 'G3P + DHAP', output: 'Frutose-1,6-BP', control: 'Aldolase' },
+    { input: 'H₂O', output: 'Pi', control: 'FBPase-1: ↓ AMP, F-2,6-BP · ↑ citrato' },
+    { input: 'H₂O', output: 'Pi', control: 'Glicose-6-fosfatase · ↑ glucagon' },
+  ],
+  glicogenese: [
+    { input: 'ATP', output: 'ADP', control: 'Hexoquinase ↓ G6P · glicoquinase ↑ insulina' },
+    { input: 'UTP', output: 'PPi → 2 Pi', control: 'UDP-glicose pirofosforilase' },
+    { input: 'UDP-Glicose', output: 'UDP', control: 'Glicogenina inicia em Tyr' },
+    { input: 'UDP-Glicose', output: 'UDP', control: '↑ Insulina/PP1/G6P · ↓ glucagon/adrenalina' },
+    { input: 'Bloco de ~7 glicoses', output: 'Ligação α-1,6', control: 'Enzima ramificadora' },
+  ],
+  glicogenolise: [
+    { input: 'Pi', output: 'Glicose-1-P', control: '↑ glucagon/adrenalina, AMP, Ca²⁺ · ↓ insulina' },
+    { input: 'H₂O', output: 'Glicose livre (8–10%)', control: 'Transferase + α-1,6-glicosidase' },
+    { input: 'Glicose-1-P', output: 'Glicose-6-P', control: 'Fosfoglicomutase' },
+    { input: 'H₂O', output: 'Pi + glicose', control: 'Fígado/RE; ausente no músculo' },
+  ],
+  'beta-oxidacao': [
+    { input: 'CoA-SH + ATP + carnitina', output: 'AMP + PPi', control: 'CPT-I: ↓ malonil-CoA' },
+    { input: 'CoA-SH + FAD', output: 'Carnitina + FADH₂', control: 'CPT-II + acil-CoA desidrogenase' },
+    { input: 'H₂O', output: 'L-β-hidroxiacil-CoA', control: 'Enoil-CoA hidratase' },
+    { input: 'NAD⁺', output: 'NADH + H⁺', control: '↓ alta razão NADH/NAD⁺' },
+    { input: 'CoA-SH', output: 'Acetil-CoA', control: 'Tiolase: ↓ acetil-CoA' },
+    { input: 'FAD · nova volta', output: 'FADH₂ · cadeia −2C', control: 'A espiral continua até acetil-CoA' },
+  ],
+  'ciclo-da-ureia': [
+    { input: 'Ornitina', output: 'Pi', control: 'OTC · mitocôndria' },
+    { input: 'Aspartato + ATP', output: 'AMP + PPi', control: 'Entrada do 2º nitrogênio' },
+    { input: 'Argininossuccinato', output: 'Fumarato', control: 'Conexão com o ciclo de Krebs' },
+    { input: 'H₂O', output: 'Ureia + ornitina', control: 'Arginase hepática' },
+    { input: 'NH₄⁺ + HCO₃⁻ + 2 ATP', output: '2 ADP + Pi', control: 'CPS-I: ↑ N-acetilglutamato' },
+  ],
+  'via-das-pentoses': [
+    { input: 'NADP⁺ + H₂O', output: 'NADPH + H⁺', control: 'G6PD: ↑ NADP⁺/insulina · ↓ NADPH' },
+    { input: 'NADP⁺', output: 'NADPH + H⁺ + CO₂', control: '6-fosfogliconato desidrogenase' },
+    { input: 'Ribulose-5-P', output: 'Ribose-5-P', control: 'Isomerase · nucleotídeos' },
+    { input: 'Ribulose-5-P', output: 'Xilulose-5-P', control: 'Epimerase' },
+    { input: 'X5P + R5P', output: 'S7P + G3P', control: 'Transcetolase · TPP/B1 · transfere 2C' },
+    { input: 'S7P + G3P', output: 'F6P + E4P', control: 'Transaldolase · transfere 3C' },
+    { input: 'X5P + E4P', output: 'F6P + G3P', control: 'Transcetolase · TPP/B1' },
+  ],
+}
+
+export const getEdgeDetails = (slug) => edgeDetails[slug] ?? []
