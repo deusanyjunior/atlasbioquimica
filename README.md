@@ -75,7 +75,7 @@ src/
 
 O conteúdo didático foi adaptado dos arquivos:
 
-- `passo_a_passo_das_vias_metab_licas_enzimas_e_regula_o.md`
-- `guia_completo_de_bioqu_mica_metabolismo_enzimologia_e_lip_dios.md`
+- `passo_a_passo_das_vias_metabolicas_enzimas_e_regulacao.md`
+- `guia_completo_de_bioquimica_metabolismo_enzimologia_e_lipidios.md`
 
 Material destinado a estudo. Não substitui orientação médica ou bibliografia acadêmica revisada.
